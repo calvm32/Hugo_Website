@@ -39,7 +39,7 @@ publications:
   publishedIn:
     name: arXiv
     date: November 2026 
-    url: submit/8439482 
+    url: https://arxiv.org/abs/2611.39134
   authors:
     - name: Calum Heldt
       url: https://www.calheldt.xyz
@@ -47,6 +47,11 @@ publications:
     - name: Miheala Teodora Velcsov
       url: https://www.unomaha.edu/college-of-arts-and-sciences/mathematics/about-us/directory/dora-velcsov.php
   paper:
-    summary: "Coming soon."
-    # url: ""
+    summary: "Since 2006, white-nose syndrome (WNS) has rapidly spread across the 
+      continental United States and devastated bat populations, with some species 
+      losing up to 90% of their populations in affected areas. By developing and 
+      analyzing a Boolean network, we find that acquired resistance and environmental 
+      fungal decay play important roles in long-term population survival, while initial 
+      infection levels have relatively little influence."
+    url: https://arxiv.org/abs/2611.39134
   tags: ["dyn-sys", "boolean-networks"]
