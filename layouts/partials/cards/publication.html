@@ -1,7 +1,7 @@
-{{ $dataCategories:= slice "pub-all"}}
-{{ range .categories}}
-  {{ $dataCategories = $dataCategories | append (printf "pub-%s" .)}}
-{{end}}
+{{ $dataCategories := slice "pub-all" }}
+{{ range .tags }}
+  {{ $dataCategories = $dataCategories | append (printf "pub-%s" .) }}
+{{ end }}
 
 <div
   class="col-12 p-2 pub-filtr-item"

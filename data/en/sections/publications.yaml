@@ -33,7 +33,7 @@ publications:
     summary: Students often apply logarithmic identities without accounting for their domain of definition, 
       leading to missing or extraneous solutions. We investigate the treatment of these errors in websites 
       students may use to learn about logarithmic identities.
-    url: http://sigmaa.maa.org/rume/RUME27_Proceedings.pdf
+    url: "posts/projects/math-ed"
   tags: ["math-ed"]
 - title: "Infection, Immunity, and Population Dynamics in Midwestern Bat Hibernacula: A Boolean Network Model of White-Nose Syndrome"
   publishedIn:
@@ -45,7 +45,7 @@ publications:
       url: https://www.calheldt.xyz
     - name: Nick Linares
     - name: Miheala Teodora Velcsov
-      url: https://www.unomaha.edu/college-of-arts-and-sciences/mathematics/about-us/directory/dora-velcsov.php
+      url: "posts/projects/bn-ecology"
   paper:
     summary: "Since 2006, white-nose syndrome (WNS) has rapidly spread across the 
       continental United States and devastated bat populations, with some species 
